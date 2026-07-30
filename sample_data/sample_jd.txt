@@ -1,0 +1,11 @@
+We are hiring a Data Analyst / Junior Data Scientist.
+
+Requirements:
+- Strong skills in Python and SQL
+- Experience with Machine Learning and data analysis
+- Familiarity with Pandas, Numpy, and Scikit-learn
+- Knowledge of Tableau or Power BI for reporting
+- Experience with REST API development is a plus (Flask/Django)
+- Good communication and teamwork skills
+- Familiarity with Git and version control
+- Exposure to AWS or cloud platforms is a bonus

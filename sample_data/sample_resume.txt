@@ -1,0 +1,20 @@
+Aditi Sharma
+Email: aditi.sharma@example.com | Phone: +91 98765 43210
+
+EDUCATION
+B.Tech in Computer Science, XYZ University, 2022-2026
+
+SKILLS
+Python, SQL, Machine Learning, Pandas, Numpy, Scikit-learn, Data Analysis,
+HTML, CSS, Git, Communication
+
+PROJECTS
+- Built a movie recommendation system using collaborative filtering in Python.
+- Developed a data dashboard using Power BI to visualize sales trends.
+- Created a REST API using Flask for a student management system.
+
+EXPERIENCE
+Data Analysis Intern, ABC Corp (Summer 2025)
+- Cleaned and analyzed large datasets using Pandas and SQL.
+- Built visualizations to support business decision-making.
+- Collaborated with a team of 5 using Agile methodology.
